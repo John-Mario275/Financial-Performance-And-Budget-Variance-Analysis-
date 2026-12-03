@@ -81,7 +81,7 @@ The exploratory data analysis focused on examining financial performance across 
 The analysis revealed the following key findings:
 
 **OVERALL FINANCIAL PERFORMANCE**
-- Combined actual and budget totals amounted to approximately ₦12.01 million, comprising ₦18.12 million in actuals and ₦17.94 million in budget allocations.
+- Combined actual and budget totals amounted to approximately ₦36.06 million, comprising ₦18.12 million in actuals and ₦17.94 million in budget allocations.
 - The organisation recorded an absolute variance of approximately ₦182.24 thousand, representing an overall variance of 1.02%, below the established 5% materiality threshold.
 
 **DEPARTMENTAL AND ACCOUNT-LEVEL PERFORMANCE**
