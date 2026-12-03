@@ -81,16 +81,16 @@ The exploratory data analysis focused on examining financial performance across 
 The analysis revealed the following key findings:
 
 **OVERALL FINANCIAL PERFORMANCE**
-- Combined actual and budget totals amounted to approximately ₦24.05 million, comprising ₦12.11 million in actuals and ₦11.93 million in budget allocations.
-- The organisation recorded an absolute variance of approximately ₦175.55 thousand, representing an overall variance of 1.47%, below the established 5% materiality threshold.
+- Combined actual and budget totals amounted to approximately ₦12.01 million, comprising ₦18.12 million in actuals and ₦17.94 million in budget allocations.
+- The organisation recorded an absolute variance of approximately ₦182.24 thousand, representing an overall variance of 1.02%, below the established 5% materiality threshold.
 
 **DEPARTMENTAL AND ACCOUNT-LEVEL PERFORMANCE**
-- Technology recorded the highest departmental absolute variance at approximately ₦79,000.
-- Payroll recorded the largest account-level absolute variance at approximately ₦72,000.
+- Technology recorded the highest departmental absolute variance at approximately ₦90,000.
+- Marketing recorded the largest account-level absolute variance at approximately ₦89,000.
 
 **INCOME AND EXPENDITURE PERFORMANCE**
-- Expenditure actuals of approximately ₦10.322 million exceeded the budget of ₦10.187 million, resulting in an unfavourable variance.
-- Income actuals of approximately ₦1.788 million surpassed the budget of ₦1.748 million, indicating favourable revenue performance.
+- Expenditure actuals of approximately ₦15.53 million exceeded the budget of ₦15.42 million, resulting in an unfavourable variance.
+- Income actuals of approximately ₦2.58 million surpassed the budget of ₦2.51 million, indicating favourable revenue performance.
 
 **MONTHLY PERFORMANCE TRENDS**
 - February 2025 recorded the highest expenditure absolute variance at approximately ₦68,000.
@@ -99,7 +99,7 @@ The analysis revealed the following key findings:
 - June 2026 recorded the highest expenditure absolute variance at approximately ₦27,000.
   
 **MATERIALITY ASSESSMENT**
-- Certain accounts across the departments recorded material variances exceeding the 5% threshold, with Customer Service exhibiting the most unfavourable financial performance.
+- Certain accounts across the departments recorded material variances exceeding the 5% threshold.
 
 ## **Visualizations**
 
@@ -133,7 +133,7 @@ The Power BI report consists of three interactive dashboard views:
 ## **Business Insights**
 
 The analysis revealed the following key insights:
-- Technology recorded the highest departmental absolute variance, while Payroll had the largest account-level variance.
+- Technology recorded the highest departmental absolute variance, while Marketing had the largest account-level variance.
 - Expenditure overruns were the primary contributor to the unfavourable expenditure position, despite income exceeding budget expectations.
 - Although the overall variance of 1.47% remained below the 5% materiality threshold, specific department-account combinations recorded material variances.
 - The trend analysis reveals inconsistent financial performance across the reporting periods, with monthly variances fluctuating considerably from the organisation’s budget targets.
